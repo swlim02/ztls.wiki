@@ -5,12 +5,12 @@ ZTLS vs. TLS latency 비교
 ## 시험구간
 * DNS: 서울대
 * Clinet: 서울대
-* Server0: 서울대 (Client와 동일 PC)
+* Server0: 서울대 (Client와 동일 PC) <처리시간 차이를 보기 위함>
 * Server1: 한국 AWS (TTL: 45, round trip time: 5~9ms)
 * Server2: 미국 오하이오 AWS (TTL: 38, round trip time: 193ms)
 * Server3: 브라질 상파울루 AWS (TTL: 33, round trip time: 314ms)
-* Server4: 영국 런던 AWS
-* Server5: 남아프라카공화국 케이프타운
+* Server4: 영국 런던 AWS (TTL: 28, round trip time: 244ms)
+* Server5: 남아프라카공화국 케이프타운 (TTL: 35, round trip time: 367ms)
 
 ## 걱정점
 * 실험시 stub DNS의 cache 여부 체크
