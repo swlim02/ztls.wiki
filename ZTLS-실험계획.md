@@ -15,5 +15,10 @@ ZTLS vs. TLS latency 비교
 ## 걱정점
 * 실험시 stub DNS의 cache 여부 체크
 
+## Code 위치
+* TLS: https://github.com/sstto/openssl
+* ZTLS: https://github.com/sstto/tls1.3_simple_echo_server
+
+
  
 
