@@ -12,6 +12,9 @@ ZTLS vs. TLS latency 비교
 * Server4: 영국 런던 AWS (TTL: 28, round trip time: 244ms)
 * Server5: 남아프라카공화국 케이프타운 (TTL: 35, round trip time: 367ms)
 
+## 세부실험계획
+
+
 ## 걱정점
 * 실험시 stub DNS의 cache 여부 체크
 
