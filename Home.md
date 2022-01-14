@@ -8,3 +8,6 @@
 
 # 실험
 [[ZTLS-실험계획]]
+
+# 참고
+* https://www.zimuel.it/blog/sign-and-verify-a-file-using-openssl
